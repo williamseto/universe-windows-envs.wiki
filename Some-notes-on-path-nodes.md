@@ -44,6 +44,7 @@ Node information in memory
 
 - currently do not know exactly how regions of nodes are laid out in memory, but from digging around based a couple of known nodes (and cross checking with the xml files), there appears to be a structure as so:
 
+```
 class NodeInfo
 {
 public:
@@ -59,6 +60,7 @@ public:
 	__int32 Flags3; //0x0024 
 
 }; //Size=0x0028
+```
 
 - 'XCoord': the coordinates are stored as scaled signed 16-bit integers. to get the actual float value, we multiply the integer value by the scale factor. so if the value is 7090 and the scale is 0.25, the actual x-coord is 1772.5. not sure if different groups of nodes have different scale factors; it is currently 0.25 in all experiments so far.
 

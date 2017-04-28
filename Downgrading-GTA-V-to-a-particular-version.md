@@ -1,7 +1,7 @@
-since Steam sometimes forces GTA V to update, we need to replace the game files to go back the version we have been developing on. at this time, the version is 1.0.944.2
+since Steam sometimes forces GTA V to update, we need to replace the game files to go back the version we have been developing on.
 
 
-simply go to the folder '1_0_944_2' and copy files as so:
+simply copy your saved files as so:
 
 - 'GTA5.exe' -> 'C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V\GTA5.exe'
 
